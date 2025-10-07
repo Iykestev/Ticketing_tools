@@ -1,0 +1,18 @@
+{
+  "tickets": [
+    {
+      "ticket_id": 1,
+      "title": "air ticket",
+      "description": "round trip lagos-owerri",
+      "priority": "medium",
+      "status": "5",
+      "created_by": "Iyke Stev",
+      "assigned_to": "Vivian Nwachukwu",
+      "category": "billing",
+      "created_at": "2025-10-07T19:18:35.999444",
+      "updated_at": "2025-10-07T19:22:39.595716",
+      "comments": []
+    }
+  ],
+  "next_id": 2
+}
